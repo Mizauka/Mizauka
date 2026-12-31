@@ -1,0 +1,25 @@
+{
+  "name": "mizauka-blog",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "水渍（Mizauka）的个人博客与数字花园 · Powered by VitePress, Vue 3 & Valance UI",
+  "scripts": {
+    "sync:assets": "node scripts/sync-assets.mjs",
+    "dev": "pnpm run sync:assets && vitepress dev docs --host 0.0.0.0",
+    "build": "pnpm run sync:assets && vitepress build docs",
+    "preview": "vitepress preview docs --host 0.0.0.0",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@mizauka/valance-ui-vitepress-theme": "0.5.0-alpha.1",
+    "@mizauka/valance-ui-vue": "0.5.0-alpha.1",
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.3",
+    "vue-tsc": "^2.2.8"
+  }
+}
