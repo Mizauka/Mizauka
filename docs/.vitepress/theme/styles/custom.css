@@ -1,0 +1,35 @@
+/* Mizauka Blog — Flat Geometric Polish on top of @mizauka/valance-ui-vitepress-theme */
+
+.mz-figure {
+  margin: 18px 0;
+  padding: 0;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--divider-hairline);
+}
+
+.mz-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 !important;
+  border: none !important;
+}
+
+.mz-figure figcaption {
+  padding: 8px 12px;
+  border-top: 1px solid var(--divider-hairline);
+  font-size: var(--ui-font-xs);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.mz-art-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.mz-art-grid .mz-figure {
+  margin: 0;
+}
